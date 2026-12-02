@@ -288,6 +288,9 @@ struct csi_frame_mask {
 
 struct csi_frame_mask global_frame_mask = {0};
 
+struct wpa_driver_nl80211_data *drv;
+struct i802_bss *bss;
+
 #define MCC_QUOTA_MIN 10
 #define MCC_QUOTA_MAX 90
 /* Only one quota entry for now */
